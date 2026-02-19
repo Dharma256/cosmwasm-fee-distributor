@@ -1,0 +1,19 @@
+[package]
+name = "cosmwasm-fee-distributor"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+cosmwasm-std = "1.5.0"
+cosmwasm-storage = "1.5.0"
+cw2 = "1.1.0"
+cw20 = "1.1.0"
+schemars = "0.8.15"
+serde = { version = "1.0.188", default-features = false, features = ["derive"] }
+thiserror = "1.0.49"
+
+[dev-dependencies]
+cosmwasm-schema = "1.5.0"

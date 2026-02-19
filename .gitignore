@@ -1,0 +1,10 @@
+# Cargo
+target/
+Cargo.lock
+
+# Wasm
+*.wasm
+*.wasm.gz
+
+# OS
+.DS_Store
